@@ -13,6 +13,7 @@ release.properties
 .idea/
 *.iml
 out/
+VS-Code.iml
 
 # Visual Studio Code
 .vscode/
